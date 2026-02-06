@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: facebookauth
+  security:
+    oauth2:
+      client:
+        registration:
+          facebook:
+            client-id: 2802936070037705
+            client-secret: 602a5aeab77ca34754b0463721dbc2a6
+            scope:
+              - email
+              - public_profile
+              - user_birthday
+              - user_gender
+        provider:
+          facebook:
+            user-info-uri: https://graph.facebook.com/me?fields=id,name,email,picture,birthday,gender
+
+
+
+
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: 123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
